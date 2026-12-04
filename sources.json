@@ -1,16 +1,16 @@
 {
   "x86_64-linux": {
-    "version": "0.22.5.1",
-    "tar_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64_linux.tar.xz",
-    "tar_sha256": "sha256-LVuh4DxNoGHemt8rcUuWerVbewF7N82TCA/bl8ADiIY=",
-    "appimage_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-x86_64.AppImage",
-    "appimage_sha256": "sha256-l1vGVHSlvx1BDDa50OkUEjy+ZgkwQ8Ho213IaNNiOVU="
+    "version": "0.22.6.1",
+    "tar_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-x86_64_linux.tar.xz",
+    "tar_sha256": "sha256-WkguPIMjiaQCO3Z9mNZxF3mqVpX7OWAUiGSocgXMM7Y=",
+    "appimage_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-x86_64.AppImage",
+    "appimage_sha256": "sha256-igTIFI/5VN06p2iy7KFdnikytov88cV7QGQebXlBcM8="
   },
   "aarch64-linux": {
-    "version": "0.22.5.1",
-    "tar_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-arm64_linux.tar.xz",
-    "tar_sha256": "sha256-bNfoVY3piOeFFTgjldmQBmtlG9MuyZcE/U/pQTtS6MM=",
-    "appimage_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.5.1/helium-0.22.5.1-arm64.AppImage",
-    "appimage_sha256": "sha256-RpWm+F7ZUi/hGpvtmKkd8Dn0uzLRE8YVyZLM4z+I5Eo="
+    "version": "0.22.6.1",
+    "tar_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-arm64_linux.tar.xz",
+    "tar_sha256": "sha256-oEaehwNGhTeTXGxs/RZ8FBNHrytXp8xbxt3G+9oWzgk=",
+    "appimage_url": "https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-arm64.AppImage",
+    "appimage_sha256": "sha256-cWMVhtN0lkoIWueQEjWeuaZaKX4jSIJvZ+bsyQi9ucM="
   }
 }
